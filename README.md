@@ -66,7 +66,8 @@ for char, code in huffman_codes.items():
 ```
 
 ## Output:
-<img width="1377" height="300" alt="image" src="https://github.com/user-attachments/assets/a79fdbc2-742b-4abc-bbb8-4be705e26f7c" />
+<img width="1222" height="220" alt="image" src="https://github.com/user-attachments/assets/a56ab992-a62b-4127-bf4c-6b8adafb6ad2" />
+
 
 ## Result
 Huffman Coding was implemented successfully. The character frequencies were calculated, a Huffman tree was constructed, and binary Huffman codes were generated and displayed.
